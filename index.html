@@ -1,17 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
   <meta charset="UTF-8">
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Learn AI in Marathi</title>
 
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css">
 
-  <!-- Icons -->
+  <!-- Font Awesome Icons -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
   >
+
+  <!-- AOS Animation CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+  >
+
 </head>
 
 <body>
@@ -24,18 +36,39 @@
       Learn AI
     </div>
 
-    <ul>
-      <li>Home</li>
-      <li>Concepts</li>
-      <li>Roadmap</li>
-      <li>About</li>
+    <!-- Hamburger Icon -->
+
+    <div class="menu-icon" id="menuIcon">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- Navigation Links -->
+
+    <ul id="navLinks">
+
+      <li>
+        <a href="#home">Home</a>
+      </li>
+
+      <li>
+        <a href="#concepts">Concepts</a>
+      </li>
+
+      <li>
+        <a href="#roadmap">Roadmap</a>
+      </li>
+
+      <li>
+        <a href="#about">About</a>
+      </li>
+
     </ul>
 
   </nav>
 
   <!-- Hero Section -->
 
-  <section class="hero">
+  <section class="hero" id="home" data-aos="fade-up">
 
     <div class="hero-content">
 
@@ -49,61 +82,304 @@
 
       <div class="buttons">
 
-        <button class="primary-btn">
-          Start Learning
-        </button>
-
-        <button class="secondary-btn">
-          Explore Concepts
-        </button>
-
+        <a href="#roadmap">
+  <button class="primary-btn">
+    Start Learning
+  </button>
+</a>
+<a href="#concepts">
+  <button class="secondary-btn">
+    Explore Concepts
+  </button>
+</a> 
       </div>
 
     </div>
 
   </section>
 
-  <!-- AI Concepts -->
+  <!-- AI Concepts Section -->
 
-  <section class="concept-section">
+  <section class="concept-section" id="concepts" data-aos="fade-up">
 
     <h2>Popular AI Concepts</h2>
 
     <div class="cards">
 
-      <div class="card">
-        <i class="fa-solid fa-brain"></i>
+      <a href="concepts/machine-learning.html" class="card-link">
 
-        <h3>Machine Learning</h3>
+<div class="card">
+
+  <i class="fa-solid fa-brain"></i>
+
+  <h3>
+    Machine Learning <br>
+    (डेटावरून शिकणारी AI)
+  </h3>
+
+  <p>
+    AI system data मधून patterns शिकते आणि prediction करते.
+  </p>
+
+</div>
+
+</a>
+      <a href="concepts/generative-ai.html" class="card-link">
+
+<div class="card">
+
+  <i class="fa-solid fa-robot"></i>
+
+  <h3>
+    Generative AI <br>
+    (Content तयार करणारी AI)
+  </h3>
+
+  <p>
+    ही AI text, image, code, video सारखा नवीन content तयार करते.
+  </p>
+
+</div>
+
+</a>
+
+      <a href="concepts/neural-networks.html" class="card-link">
+
+<div class="card">
+
+  <i class="fa-solid fa-microchip"></i>
+
+  <h3>
+    Neural Networks <br>
+    (मेंदूसारखी AI System)
+  </h3>
+
+  <p>
+    Human brain सारखी structure वापरून AI decision घेते.
+  </p>
+
+</div>
+
+</a>
+
+    </div>
+
+  </section>
+
+  <!-- Why Learn AI Section -->
+
+  <section class="why-ai" data-aos="fade-right">
+
+    <h2>Why Learn AI?</h2>
+
+    <div class="why-container">
+
+      <div class="why-card">
+
+        <i class="fa-solid fa-briefcase"></i>
+
+        <h3>Career Growth</h3>
 
         <p>
-          Learn how machines learn patterns from data.
+          AI skills are becoming highly valuable in software and tech industries.
         </p>
+
       </div>
 
-      <div class="card">
-        <i class="fa-solid fa-robot"></i>
+      <div class="why-card">
 
-        <h3>Generative AI</h3>
+        <i class="fa-solid fa-lightbulb"></i>
+
+        <h3>Future Technology</h3>
 
         <p>
-          Understand how AI creates text, images and code.
+          AI is transforming healthcare, business, education and daily life.
         </p>
+
       </div>
 
-      <div class="card">
-        <i class="fa-solid fa-microchip"></i>
+      <div class="why-card">
 
-        <h3>Neural Networks</h3>
+        <i class="fa-solid fa-globe"></i>
+
+        <h3>Global Opportunities</h3>
 
         <p>
-          Explore the brain-like structure behind AI systems.
+          AI knowledge opens international job and freelance opportunities.
         </p>
+
       </div>
 
     </div>
 
   </section>
 
+  <!-- AI Roadmap Section -->
+
+  <section class="roadmap" id="roadmap" data-aos="zoom-in">
+
+    <h2>AI Learning Roadmap</h2>
+
+    <div class="roadmap-container">
+
+      <!-- Step 1 -->
+
+      <div class="roadmap-step">
+
+        <span>1</span>
+
+        <h3>Web & Programming Basics</h3>
+
+        <p>
+          (HTML, CSS, JavaScript) <br><br>
+
+          Website structure समजून घेणे <br>
+          UI design basics <br>
+          Responsive websites बनवणे <br>
+          Logic building सुरू करणे <br>
+          Frontend development foundation
+        </p>
+
+      </div>
+
+      <!-- Step 2 -->
+
+      <div class="roadmap-step">
+
+        <span>2</span>
+
+        <h3>React & Modern Development</h3>
+
+        <p>
+          (React, Components, APIs) <br><br>
+
+          Modern UI development <br>
+          Reusable components बनवणे <br>
+          Dynamic websites तयार करणे <br>
+          API integration समजणे <br>
+          Real project structure शिकणे
+        </p>
+
+      </div>
+
+      <!-- Step 3 -->
+
+      <div class="roadmap-step">
+
+        <span>3</span>
+
+        <h3>Python & AI Foundations</h3>
+
+        <p>
+          (Python, Data, Logic) <br><br>
+
+          Python basics <br>
+          AI साठी programming logic <br>
+          Data handling <br>
+          Libraries basics <br>
+          AI ecosystem understanding
+        </p>
+
+      </div>
+
+      <!-- Step 4 -->
+
+      <div class="roadmap-step">
+
+        <span>4</span>
+
+        <h3>Machine Learning & Deep Learning</h3>
+
+        <p>
+          (ML, Neural Networks) <br><br>
+
+          Machine Learning concepts <br>
+          Data वरून prediction <br>
+          Neural Networks basics <br>
+          AI model training <br>
+          Real-world AI examples
+        </p>
+
+      </div>
+
+      <!-- Step 5 -->
+
+      <div class="roadmap-step">
+
+        <span>5</span>
+
+        <h3>Generative AI & Real AI Projects</h3>
+
+        <p>
+          (ChatGPT, AI Apps, Deployment) <br><br>
+
+          Generative AI tools <br>
+          Prompt Engineering <br>
+          AI-powered applications <br>
+          Real AI project building <br>
+          Deployment & Resume projects
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer id="about" data-aos="fade-up">
+
+    <h2>Learn AI in Marathi</h2>
+
+    <p>
+      Learn Artificial Intelligence in simple Marathi + English language with roadmap and practical concepts.
+    </p>
+
+    <!-- Footer Links -->
+
+    <div class="footer-links">
+
+      <a href="#home">Home</a>
+      <a href="#concepts">Concepts</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#about">About</a>
+
+    </div>
+
+    <p class="copyright">
+      © 2026 Learn AI in Marathi | Developed by Vaibhav
+    </p>
+
+  </footer>
+
+  <!-- AOS Animation JS -->
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+  <!-- Hamburger Menu JS -->
+
+  <script>
+
+    const menuIcon = document.getElementById("menuIcon");
+
+    const navLinks = document.getElementById("navLinks");
+
+    menuIcon.addEventListener("click", () => {
+
+      navLinks.classList.toggle("active");
+
+    });
+
+  </script>
+
 </body>
+
 </html>
